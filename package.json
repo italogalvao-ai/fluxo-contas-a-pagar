@@ -1,0 +1,26 @@
+{
+  "name": "fluxo-painel-contas-pagar",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@netlify/blobs": "latest",
+    "@netlify/functions": "latest",
+    "@netlify/identity": "latest",
+    "@netlify/vite-plugin": "latest",
+    "@vitejs/plugin-react": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "read-excel-file": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@netlify/mcp": "^1.15.1"
+  }
+}
